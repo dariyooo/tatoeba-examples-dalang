@@ -3,35 +3,35 @@
     "name": "links.tar.bz2",
     "address": "https://downloads.tatoeba.org/exports/links.tar.bz2",
     "kind": "url",
-    "version": "2026-12-14",
-    "sha256": "e13d97e4a4f7ccf0bc02b3498f6e1b4e10889f3bec006e1b43d3c54f39de486e"
+    "version": "2026-12-21",
+    "sha256": "2c8743c15e1b017e06d8f2f2b949920c335272b53dae8623f55b282485fdf145"
   },
   "sentences_detailed.tar.bz2": {
     "name": "sentences_detailed.tar.bz2",
     "address": "https://downloads.tatoeba.org/exports/sentences_detailed.tar.bz2",
     "kind": "url",
-    "version": "2026-12-14",
-    "sha256": "1153da0b73c139a70a95bf41568b9a4b9989fd6e26136b3054d6326a13fd1edd"
+    "version": "2026-12-21",
+    "sha256": "f0a827b21228ee75ab24fb6df5913b10782e6a5e5c7f1e7c92153f9f5ad8cc53"
   },
   "sentences_with_audio.tar.bz2": {
     "name": "sentences_with_audio.tar.bz2",
     "address": "https://downloads.tatoeba.org/exports/sentences_with_audio.tar.bz2",
     "kind": "url",
-    "version": "2026-12-14",
-    "sha256": "64e5201287bdf4a5a5464300b398d5f16f2da3e7d54d021245832f6a0d929347"
+    "version": "2026-12-21",
+    "sha256": "a99a4d6a0386f4ad98c2879c5ca5d7edfe2f45d1e0250b048a6053380538d95e"
   },
   "user_languages.tar.bz2": {
     "name": "user_languages.tar.bz2",
     "address": "https://downloads.tatoeba.org/exports/user_languages.tar.bz2",
     "kind": "url",
-    "version": "2026-12-14",
-    "sha256": "37687aa4d280e4c4457c429ea277f221cbc3449311edb96f12327f1837a89e5f"
+    "version": "2026-12-21",
+    "sha256": "9a2c91ef863fe6eb6ff7fc8d7a16af8e6984aa03b3b252f9a972cee9df2ac2d3"
   },
   "users_sentences.csv": {
     "name": "users_sentences.csv",
     "address": "https://downloads.tatoeba.org/exports/users_sentences.csv",
     "kind": "url",
-    "version": "2026-12-14",
-    "sha256": "c5adcf5d28050be576b6964fee5434e7b5ff52d5db5b79d30038a318044e1611"
+    "version": "2026-12-21",
+    "sha256": "e168f4a765dd2e99bf440cac6ff02f31aad7789efff8bfc90534b13fe1fd2edf"
   }
 }
