@@ -39,13 +39,14 @@ def stream_tar_bz2(filename: str) -> Iterator[str]:
 # --- Parsers (one per Tatoeba export) ---
 
 
-def parse_user_skills(tmp_dir: str) -> dict[tuple[str, str], str]:
+def parse_user_skills(tmp_dir: str) -> dict[tuple[str, str], int]:
+    """Self-rated skill (0 to 5) per user and language, a user who gave no rating (`\\N`) is left out."""
     print("1. Parsing user skills...")
-    skills: dict[tuple[str, str], str] = {}
+    skills: dict[tuple[str, str], int] = {}
     for line in stream_tar_bz2(os.path.join(tmp_dir, "user_languages.tar.bz2")):
         parts = line.split("\t")
-        if len(parts) >= 3:
-            skills[(parts[2], parts[0])] = parts[1]
+        if len(parts) >= 3 and parts[1].isdigit():
+            skills[(parts[2], parts[0])] = int(parts[1])
     return skills
 
 
@@ -334,12 +335,8 @@ def run_pipeline(
         if total_review:
             stats.append({"statName": "review_score", "value": total_review})
         sk = skills.get((user, lang))
-        if sk:
-            value = int(sk) if sk.isdigit() else 0
-            entry = {"statName": "user_skill", "value": value}
-            if str(value) != str(sk):
-                entry["displayValue"] = str(sk)  # preserve non-numeric self-reports (e.g. "\N")
-            stats.append(entry)
+        if sk is not None:  # 0 is a rating too
+            stats.append({"statName": "user_skill", "value": sk})
 
         obj = {
             "groupIds": sorted(group_ids),
